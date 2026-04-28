@@ -1,0 +1,39 @@
+{
+  "updated": "di 28 apr 08:03",
+  "wellness": [
+    { "date": "2026-04-15", "ctl": 15.1, "atl": 40.9, "hrv": 85,  "rhr": 55, "sleep": 6.13 },
+    { "date": "2026-04-16", "ctl": 14.8, "atl": 35.5, "hrv": 88,  "rhr": 51, "sleep": 6.23 },
+    { "date": "2026-04-17", "ctl": 17.0, "atl": 45.1, "hrv": 49,  "rhr": 51, "sleep": 4.85 },
+    { "date": "2026-04-18", "ctl": 17.2, "atl": 42.4, "hrv": 91,  "rhr": 51, "sleep": 5.47 },
+    { "date": "2026-04-19", "ctl": 17.8, "atl": 42.4, "hrv": 63,  "rhr": 52, "sleep": 7.87 },
+    { "date": "2026-04-20", "ctl": 17.3, "atl": 36.7, "hrv": 87,  "rhr": 52, "sleep": 4.47 },
+    { "date": "2026-04-21", "ctl": 18.6, "atl": 41.3, "hrv": 60,  "rhr": 52, "sleep": 6.82 },
+    { "date": "2026-04-22", "ctl": 18.6, "atl": 38.1, "hrv": 91,  "rhr": 55, "sleep": 6.22 },
+    { "date": "2026-04-23", "ctl": 18.1, "atl": 33.0, "hrv": 85,  "rhr": 52, "sleep": 6.33 },
+    { "date": "2026-04-24", "ctl": 17.9, "atl": 29.8, "hrv": 70,  "rhr": 48, "sleep": 6.47 },
+    { "date": "2026-04-25", "ctl": 17.5, "atl": 25.8, "hrv": 91,  "rhr": 49, "sleep": 6.77 },
+    { "date": "2026-04-26", "ctl": 18.9, "atl": 32.5, "hrv": 86,  "rhr": 49, "sleep": 5.06 },
+    { "date": "2026-04-27", "ctl": 18.4, "atl": 28.2, "hrv": 91,  "rhr": 52, "sleep": 5.82 },
+    { "date": "2026-04-28", "ctl": 18.0, "atl": 24.4, "hrv": null, "rhr": null, "sleep": null }
+  ],
+  "events": [
+    { "date": "2026-04-29", "name": "Herstelloop", "description": "20 min volledig rustig. HR onder 125 bpm." },
+    { "date": "2026-04-30", "name": "Herstelloop", "description": "25 min Z1. HR max 125 bpm." },
+    { "date": "2026-05-03", "name": "Herstelrit", "description": "90 min rustig fietsen. Z1-Z2, HR max 135." },
+    { "date": "2026-05-05", "name": "Fiets — Z2 + 2×30 min Z3", "description": "3 uur totaal. 20 min opwarmen Z2. Dan 2×30 min Zone 3 met 15 min Z2 herstel ertussen." },
+    { "date": "2026-05-06", "name": "Z2 Loopje", "description": "30 min Zone 2. HR strikt 120-135 bpm." },
+    { "date": "2026-05-07", "name": "Baan — 8×400m", "description": "10 min inlopen Z1-Z2. 8×400m @ 5km-wedstrijdtempo. 90 sec wandelherstel. 10 min uitlopen." },
+    { "date": "2026-05-10", "name": "Lange Duurloop", "description": "65 min Z2. HR bewust 120-135 bpm." }
+  ],
+  "readiness": {
+    "total": 1,
+    "hS": 1,
+    "sS": 0,
+    "fS": 0,
+    "latestHrv": 91,
+    "hrv7avg": 82,
+    "avgS": 5.8,
+    "sl7avg": 6.1,
+    "form": -6.4
+  }
+}
